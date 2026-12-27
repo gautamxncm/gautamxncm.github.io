@@ -276,10 +276,10 @@ document.addEventListener('click',function(event){
         <a id="navEmailIcon" href="mailto:0kr.gautam@gmail.com" title="Email Gautam" aria-label="Email" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-[#03045E]/10 active:scale-95 transition-all cursor-pointer" target="_blank" rel="noopener noreferrer">
           <svg class="w-[19px] h-[19px] pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"></path></svg>
         </a>
-        <a id="navInstagramIcon" href="https://www.instagram.com/gautm.here?bqrl=OTN3dW1td2M5YTNo" target="_blank" rel="noopener noreferrer" title="Instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-[#03045E]/10 active:scale-95 transition-all cursor-pointer">
+        <a id="navInstagramIcon" href="https://www.instagram.com/gautm.here?bqrl=OTN3dW1td2M5YTNo" title="Instagram" aria-label="Instagram" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-[#03045E]/10 active:scale-95 transition-all cursor-pointer" target="_blank" rel="noopener noreferrer">
           <svg class="w-[18px] h-[18px] pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm8.75 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"></path></svg>
         </a>
-        <a id="navTelegramIcon" href="https://t.me/gautmxncm" target="_blank" rel="noopener noreferrer" title="Telegram" aria-label="Telegram" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-[#03045E]/10 active:scale-95 transition-all cursor-pointer">
+        <a id="navTelegramIcon" href="https://t.me/gautmxncm" title="Telegram" aria-label="Telegram" class="inline-flex items-center justify-center w-9 h-9 rounded-full hover:bg-[#03045E]/10 active:scale-95 transition-all cursor-pointer" target="_blank" rel="noopener noreferrer">
           <svg class="w-[18px] h-[18px] pointer-events-none" viewBox="0 0 24 24" fill="currentColor"><path d="M21.94 4.66c.29-1.22-.45-1.7-1.25-1.4L2.95 10.1c-1.21.48-1.2 1.15-.22 1.45l4.55 1.42 10.55-6.65c.5-.3.95-.14.58.19l-8.54 7.71-.31 4.69c.46 0 .66-.21.92-.46l2.2-2.14 4.58 3.38c.84.46 1.45.22 1.66-.78l2.98-14.25z"></path></svg>
         </a>
       </div>
@@ -582,7 +582,6 @@ document.addEventListener('click',function(event){
       <div class="p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
         <p id="lbDesc" class="text-sm text-slate-600"></p>
         <div class="flex items-center gap-2 shrink-0">
-          <a id="lbLink" href="#work" target="_blank" rel="noopener noreferrer" class="hidden px-4 py-2 rounded-xl bg-[#03045E] text-white text-xs font-bold">Open Link</a>
           <button id="editLightboxProjectBtn" type="button" class="owner-only px-3 py-2 rounded-xl bg-blue-50 text-[#03045E] hover:bg-blue-100 text-xs font-bold">Edit</button>
           <button id="deleteProjectBtn" type="button" class="owner-only px-3 py-2 rounded-xl bg-rose-50 text-rose-600 hover:bg-rose-100 text-xs font-bold">Remove</button>
         </div>
@@ -708,7 +707,7 @@ document.addEventListener('click',function(event){
       <div class="px-5 py-3 border-t border-[#03045E]/12 bg-[#FBF8CC] flex flex-wrap items-center justify-between gap-2.5">
         <span class="text-[11px] font-medium text-[#03045E]/75">Tap Download PDF to save a copy.</span>
         <div class="flex items-center gap-2">
-          <a id="resumeOpenDirectBtn" href="Gautam_Singh_CV.pdf" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl border border-[#03045E]/25 bg-white text-[#03045E] text-xs font-bold hover:opacity-80">Open Direct</a>
+          <a id="resumeOpenDirectBtn" href="Gautam_Singh_CV.pdf" class="px-3.5 py-2 rounded-xl border border-[#03045E]/25 bg-white text-[#03045E] text-xs font-bold hover:opacity-80" target="_blank" rel="noopener noreferrer">Open Direct</a>
           <a id="resumeDownloadBtn" href="Gautam_Singh_CV.pdf" download="Gautam_Singh_CV.pdf" class="px-4 py-2 rounded-xl bg-[#03045E] text-white text-xs font-bold hover:opacity-90">Download PDF</a>
         </div>
       </div>
@@ -1079,10 +1078,6 @@ document.addEventListener('click',function(event){
       document.getElementById('lbCategory').textContent = item.tag || 'Project';
       document.getElementById('lbTitle').textContent = item.title;
       document.getElementById('lbDesc').textContent = item.description;
-      const linkEl = document.getElementById('lbLink');
-      const safeLink = normalizeExternalUrl(item.link);
-      if (safeLink) { linkEl.href = safeLink; linkEl.classList.remove('hidden'); }
-      else linkEl.classList.add('hidden');
       renderLightboxSlide();
       openModal('lightboxModal');
     }
