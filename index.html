@@ -700,7 +700,7 @@ document.addEventListener('click',function(event){
   </div>
 
   <!-- TOAST NOTIFICATION -->
-  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[90] px-4 py-2.5 rounded-full bg-[#122036] text-white text-xs font-bold shadow-xl">Public View Mode ON</div>
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[90] hidden px-4 py-2.5 rounded-full bg-[#122036] text-white text-xs font-bold shadow-xl"></div>
 
   <script>
     const STORAGE_KEY = 'gautam_portfolio_projects_v5';
@@ -1489,6 +1489,12 @@ document.addEventListener('click',function(event){
         const m = cloneDoc.querySelector('#' + mid);
         if (m) m.classList.add('hidden');
       });
+      const toastEl = cloneDoc.querySelector('#toast');
+      if (toastEl) {
+        toastEl.classList.add('hidden');
+        toastEl.textContent = '';
+      }
+      cloneDoc.querySelectorAll('.ripple-dot').forEach(el => el.remove());
       const area = cloneDoc.querySelector('#exportCodeArea');
       if (area) area.textContent = '';
 
